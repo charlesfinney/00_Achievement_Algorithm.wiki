@@ -6,17 +6,17 @@ _"Reading maketh a full man, conference a ready man, and writing an exact man"_
 _Sir Francis Bacon_  
   
 
-Preliminaries  
+## Preliminaries  
 Review and renew your literature search  
 
-Determine your audience  
+## Determine your audience  
 type of paper research review tutorial  
 What is the end use  
 students, researchers reviewers(gatekeepers)  
   
 initial draft is the creative part of the job, resist all editing or correcting until you produce the first draft.   
   
-the Algorithm  
+## the writing Algorithm  
 * just get started 
 * start with an outline make your roadmap start with and interesting ending use intuition (the last five minutes)  
 * Do not write the introduction till the very end  
@@ -24,18 +24,18 @@ the Algorithm
 * next write the themes results and discussions following your list of figures and tables from your outline  
 * now edit and correct  
   
-Count the conclusions (its easy to see the contributions of the work)  
+## list the conclusions (its easy to see the contributions of the work)  
 1  
 2  
 3  
   
-write the Epilogue Abstract and Acnkowledgements  
+## Now write the Epilogue; Abstract and Acknowledgements  
   
-at last  write the introduction  
-1 why was the study story written what is its purpose  
-2 assemble interestingly only the leanest essential background information sufficient to ask the audience the "dramatic question"
+## at last  write the introduction  
+1. why was the study story written what is its purpose  
+1. assemble interestingly only the leanest essential background information sufficient to ask the audience the "dramatic question"
   
-End with writing exact references briefly hinted at during your outline. 
+## End with writing exact references briefly hinted at during your outline. 
   
 #### references
 [W. Strunk and E.B. White, Elements of Style]()  
