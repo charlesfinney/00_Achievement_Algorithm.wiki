@@ -35,9 +35,9 @@ at last  write the introduction
 1 why was the study story written what is its purpose  
 2 assemble interestingly only the leanest essential background information sufficient to ask the audience the "dramatic question"
   
-end with writing exact references briefly hinted at during your outline. 
+End with writing exact references briefly hinted at during your outline. 
   
-###### references
+#### references
 [W. Strunk and E.B. White, Elements of Style]()  
   
 [ACS Author's Guide]()  
@@ -46,6 +46,6 @@ end with writing exact references briefly hinted at during your outline.
   
 [A. Eisenberg, "Effective Technical Writing"]()  
   
-P.T. O'Connerr, "Words Fail me"  
+[P.T. O'Connerr, "Words Fail me"]()  
   
 [George M. Whitesides: "Whitesides Group: Writing a paper"]()
