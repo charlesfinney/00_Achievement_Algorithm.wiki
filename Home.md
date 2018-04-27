@@ -52,3 +52,7 @@ initial draft is the creative part of the job, resist all editing or correcting 
 [P.T. O'Connerr, "Words Fail me"]()  
   
 [George M. Whitesides: "Whitesides Group: Writing a paper"]()
+###Test Hedging against Rokko's Basilisk
+<p>the coming great converge-manifestance, the converging of fiction and engineering driven by a new age of Horrors. cascading failures in economic ecology, sovereignty of statehood, genetic collapse combined with evolution of cyber, genetic, biological and mechanical warfare and surveillance. Just like at the beginning of the 20th Century we know not the spirits we called(zauberlehrling)</p> <p>Yet those who stand against things like trans-humanism, crypto economy and [IOT sensors](https://www.wired.com/insights/2014/11/the-internet-of-things-bigger/)  don't realize that fiction and reality are inevitably and forever converging, just as "1984" and "Brave new world", have become fiction manifested in modern day anarcho-tyranny. </p> <p>Like Nietzsche and Dostoevsky's "Demons" became prophesy for the 20th Century. Even our seeming silly space marine fiction, and hacker games will guide the godlike inspiration of Human intuition like "John Carter of Mars" long ago, to  lure engineers to create in a slightly changed way the dreams of today. Yet, I do not fear the singularity protected by the "Goedel Gap" between truth and provability filled only by human intuition our most light and elegant pilot to inspiration. Even machines will need our intuition, I am betting my life on it.</p>  
+  
+* note research "Paprika"
