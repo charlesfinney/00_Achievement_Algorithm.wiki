@@ -1,0 +1,1 @@
+https://earn.com/lopp/
