@@ -72,9 +72,14 @@ But the road to the Promised Land is, by definition, littered with obstacles, so
   
 By far, the most effective type of evidence is a success story about how you’ve already helped someone else (who is similar to the prospect) reach the Promised Land. Zuora has a set of customer success stories that sales reps draw on, and while they’re more elaborate in the actual deck, this testimonial captures the essence:  
   
+**the was a pre Zoura box and a post Zoura box, and it was really painful before you guys came along**  
+  
 I also like this one, from an exec at NCR (a Zuora customer), which speaks more explicitly to Zuora’s stated Promised Land:
-
-What if you don’t yet have a huge number of successful customers? Product demos are the next most effective evidence, but again, features should always be presented in the context of how they help a prospect reach the Promised Land.
+  
+**Zoura is great at reocurring billing and managing the overall enabling subscription**  
+  
+What if you don’t yet have a huge number of successful customers? Product demos are the next most effective evidence, but again, features should always be presented in the context of how they help a prospect reach the Promised Land.  
+  
 ## A Sales Narrative Works Best When Everyone Tells It  
   
 Of course, successful sales rarely happen solely as the result of a great deck. In order for salespeople to be successful, the entire organization must align around the narrative about change, Promised Land, and Magic Gifts.  
