@@ -61,6 +61,8 @@ If it’s not clear by now, successful sales decks follow the same narrative str
   
 When you introduce your product or service, do so by positioning its capabilities like the lightsaber, wizardry and spells—as “magic gifts” for helping your main character (prospect) reach that much-desired Promised Land.  
   
+![subscriber idenity](https://github.com/charlesfinney/00_Achievement_Algorithm/blob/master/subscriber_identity.jpeg)
+  
 For example, above is the slide where Zuora talks about the structure of its customer record. Out of context, this detail would likely bore even the most technical prospect.  
   
 Positioned in the context of transitioning from an “old world” to a “new world,” however, it’s the foundation for an engaging conversation with prospects—technical and otherwise—about why it’s so hard to reach the Promised Land with traditional solutions.  
