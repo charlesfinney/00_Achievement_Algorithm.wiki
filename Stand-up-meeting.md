@@ -1,14 +1,14 @@
 # carpe diem standup
 _"lets live like we mean it"_  
   
-Where do you want to go today 
+What do you want to do today?  
 What is the best possible day we can have?  
 
-Do you have any news that will make my day better?  
+Do you have any information that will make our work better?  
 
-T-boy what would you like to do, how are you getting on?  
+What would you like to do, how are you getting on?  
   
-Not your status from serving my brothers Cistercian 
+Not about your status! wisdom from serving my brothers Cistercian motto 
 
 What work items moved you yesterday?  
 what work items are likely, should we expect to move today?  
