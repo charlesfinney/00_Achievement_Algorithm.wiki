@@ -1,22 +1,33 @@
-# [alternativeto.net](https://alternativeto.net/software/sketch/)
+## real privacy software
+### Roger Dingledine TOR
+* [TOR Anonymity Online](https://www.torproject.org/index.html.en)
+* [Orbot: Tor for Android](https://guardianproject.info/apps/orbot/)
+* [Nipe - How To Fully Anonymize Your System With Tor](https://github.com/GouveaHeitor/nipe) requires Perl
+### im
+* [Ricochet Anonymous instant messaging](https://ricochet.im/)
+### file sharing
+* [OnionShare](https://onionshare.org/)
+### vpn
+* [Riseup VPN](https://riseup.net/en/vpn)
+
+## [alternativeto.net sketch](https://alternativeto.net/software/sketch/)
 * [alternativeto.net/user/charlesfinney](https://alternativeto.net/user/charlesfinney/)
 * [crypto](https://alternativeto.net/category/cryptocurrencies/)
-* [Framasoft ](https://degooglisons-internet.org/alternative?l=en)
+* [Framasoft degooglefy yourself](https://degooglisons-internet.org/alternative?l=en)
 * []()
+* [Orbot: Tor for Android]()
 ## Antivirus
 * [AV Comparatives Latest tests](https://www.av-comparatives.org/latest-tests/)
 * [AV-test](https://www.av-test.org/de/antivirus/privatanwender/)
-
+* []()
 ## Web browser
 * [Tor Browser](https://www.torproject.org/projects/torbrowser.html.en)
 * [Qupzilla](http://www.qupzilla.com/)
 * [ Midori](http://www.midori-browser.org/)
 * [Brave]()
 * [Cyberfox]()
-* []()
 
-## im
-* [Ricochet Anonymous instant messaging](https://ricochet.im/)
+
 ### AdBlocking
 * [ublock.org](https://www.ublock.org/)
 ## screen capture
