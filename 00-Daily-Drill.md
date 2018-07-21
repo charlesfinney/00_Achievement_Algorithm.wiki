@@ -2,8 +2,11 @@
 * [Browser]()
 * [Editor ]()
 * [Bitvise SSH Client]()
-### Ansible
+#### Domain name registration
+* [enome](https://www.enom.com)
+#### Ansible
 * [ansible tutorial](https://youtu.be/icR-df2Olm8)
+
 ## 01. GitHub project repo 
 * [GitHub repo]()
 * [GitHub wiki]()
@@ -19,8 +22,8 @@ sudo apt-get update
 sudo apt-get upgrade
 sudo apt-get install zsh
 ```
-## next
-* []()
+## Nerd fonts
+* [Nerd Fonts ](https://nerdfonts.com/#cheat-sheet)
 * []()
 * []()
 * []()
