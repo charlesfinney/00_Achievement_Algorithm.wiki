@@ -1,8 +1,14 @@
-## 0. Startup 
+## 00. Startup 
 * [Browser]()
 * [Editor ]()
-* [Bitvise]()
-## 01 Digital Ocean Droplet
+* [Bitvise SSH Client]()
+
+## 01. GitHub project repo 
+* [GitHub repo]()
+* [GitHub wiki]()
+* [GitHub Gists](https://gist.github.com/charlesfinney)
+
+## 02 Digital Ocean Droplet
 * []()
 * []()
 * []()
