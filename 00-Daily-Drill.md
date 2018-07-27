@@ -2,6 +2,10 @@
 * [Browser]()
 * [Editor ]()
 * [Bitvise SSH Client]()
+## SEO onsite & offsite
+* trends.google.com
+* search auto suggestions 
+* keywordtool.io
 #### Domain name registration
 * [enome](https://www.enom.com)
 #### Ansible
@@ -54,4 +58,7 @@ sudo apt-get install zsh
 
 * []()
 ## Testing
+* Code Validation 
 * [Mobile-Friendly Test](https://search.google.com/test/mobile-friendly)
+## Marketing 
+* social: Medium, Digg, printrest, tumbler, reddit, behance, videohive.net 
