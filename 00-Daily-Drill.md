@@ -102,5 +102,5 @@ ZSH_THEME="powerlevel9k/powerlevel9k"
 prereqiusite 
 * [blockstack.org](https://blockstack.org/)
 * [tallycoin]()
-Multisig wallet for projects or DAO
+### Multisig wallet for projects or DAOs
 * [www.misthos.io](https://www.misthos.io/)
