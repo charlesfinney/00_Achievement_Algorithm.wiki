@@ -20,12 +20,43 @@
 * []()
 * []()
 * []()
-### Zsh shell on unbuntu
+### Install and set Zsh shell too on unbuntu
 ```
 sudo apt-get update
 sudo apt-get upgrade
 sudo apt-get install zsh
 ```
+or via wget
+```
+sh -c "$(wget https://raw.githubusercontent.com/robbyrussell/oh-my-zsh/master/tools/install.sh -O -)"
+```
+check installation 
+```
+which zsh
+```
+#### result 
+/usr/bin/zsh  
+finney@Neo4j-workshop:~$  
+  
+### Make it your default shell:
+```
+sudo chsh -s $(which zsh)
+```
+install Powerlevel9K for Oh-My-ZSH
+```
+git clone https://github.com/bhilburn/powerlevel9k.git ~/.oh-my-zsh/custom/themes/powerlevel9k
+```
+
+change directory 
+```
+cd .oh-my-zsh
+```
+To set powerlevel9K then need to select this theme in your ~/.zshrc:
+```
+ZSH_THEME="powerlevel9k/powerlevel9k"
+```
+
+
 ## Nerd fonts
 * [Nerd Fonts ](https://nerdfonts.com/#cheat-sheet)
 * []()
