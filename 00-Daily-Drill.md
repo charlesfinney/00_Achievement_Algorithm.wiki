@@ -59,6 +59,11 @@ ZSH_THEME="powerlevel9k/powerlevel9k"
 
 ## Nerd fonts
 * [Nerd Fonts ](https://nerdfonts.com/#cheat-sheet)
+
+### Install Nerd Fontss
+```
+
+```
 * []()
 * []()
 * []()
@@ -93,3 +98,9 @@ ZSH_THEME="powerlevel9k/powerlevel9k"
 * [Mobile-Friendly Test](https://search.google.com/test/mobile-friendly)
 ## Marketing 
 * social: Medium, Digg, printrest, tumbler, reddit, behance, videohive.net 
+## Project Funding
+prereqiusite 
+* [blockstack.org](https://blockstack.org/)
+* [tallycoin]()
+Multisig wallet for projects or DAO
+* [www.misthos.io](https://www.misthos.io/)
