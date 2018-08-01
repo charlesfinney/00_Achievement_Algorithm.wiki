@@ -1,11 +1,19 @@
-## 00. Startup 
+
+## 00. Project Set-up
+### tools & keys
 * [Browser]()
 * [Editor ]()
 * [Bitvise SSH Client]()
-## SEO onsite & offsite
+### Name of the rose plus SEO onsite & offsite
 * trends.google.com
 * search auto suggestions 
 * keywordtool.io
+### Project Funding & Governance 
+prerequisite 
+* [blockstack.org](https://blockstack.org/)
+* [tallycoin]()
+### Multisig wallet for project members or DAOs
+* [misthos.io](https://www.misthos.io/)
 #### Domain name registration
 * [enome](https://www.enom.com)
 #### Ansible
@@ -60,7 +68,7 @@ ZSH_THEME="powerlevel9k/powerlevel9k"
 ## Nerd fonts
 * [Nerd Fonts ](https://nerdfonts.com/#cheat-sheet)
 
-### Install Nerd Fontss
+### Install Nerd Fonts
 ```
 
 ```
@@ -96,11 +104,7 @@ ZSH_THEME="powerlevel9k/powerlevel9k"
 ## Testing
 * Code Validation 
 * [Mobile-Friendly Test](https://search.google.com/test/mobile-friendly)
+
+
 ## Marketing 
 * social: Medium, Digg, printrest, tumbler, reddit, behance, videohive.net 
-## Project Funding
-prereqiusite 
-* [blockstack.org](https://blockstack.org/)
-* [tallycoin]()
-### Multisig wallet for projects or DAOs
-* [www.misthos.io](https://www.misthos.io/)
