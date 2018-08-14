@@ -52,13 +52,13 @@ God Mode: Make a new folder on your desktop and name it: `GodMode.{ED7BA470-8E54
 * PuTTY
 * Python
 * qb qBittorrent
-* Revo Uninstaller
+* [Revo Uninstaller](https://www.revouninstaller.com/revo_uninstaller_free_download.html)
 * Ricochet Anon instant messaging 
 * Slack
 * SnapPea - manage Android from your PC
 * Sourcetree - Atlassian visual Git
 * SpyBot Search & destroy
-* SUPERAntiSpyware
+* [SUPERAntiSpyware](https://www.superantispyware.com/support.html)
 * [Telegram](https://desktop.telegram.org/)
 * Teracopy
 * TOR
