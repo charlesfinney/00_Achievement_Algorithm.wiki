@@ -2,6 +2,7 @@
 God Mode: Make a new folder on your desktop and name it: `GodMode.{ED7BA470-8E54-465E-825C-99712043E01C}`
 ### Software
 * 7-zip
+* [AdwCleaner](https://toolslib.net/downloads/viewdownload/1-adwcleaner/)
 * Atom
 * Bisq
 * Bitvise
@@ -9,8 +10,10 @@ God Mode: Make a new folder on your desktop and name it: `GodMode.{ED7BA470-8E54
 * Brackets
 * Brave
 * calibre
-* CyberFox
+* [CCleaner](https://www.ccleaner.com/ccleaner/download/standard)
+* [CyberFox](https://cyberfox.8pecxstudios.com/cyberfox-intel-version-x64/)
 * Discord
+* [DeFix](https://toolslib.net/downloads/finish/2-delfix/)
 * Ethereum Geth GO implementation
 * Figma wireframe app design
 * filezilla
@@ -42,6 +45,7 @@ God Mode: Make a new folder on your desktop and name it: `GodMode.{ED7BA470-8E54
 * Node.js
 * nomacs
 * Notepad ++
+* [O&O Shutup 10](https://www.oo-software.com/en/shutup10)
 * Onion Share
 * PDF Creator
 * PotPlayer
@@ -55,7 +59,7 @@ God Mode: Make a new folder on your desktop and name it: `GodMode.{ED7BA470-8E54
 * Sourcetree - Atlassian visual Git
 * SpyBot Search & destroy
 * SUPERAntiSpyware
-* Telegram
+* [Telegram](https://desktop.telegram.org/)
 * Teracopy
 * TOR
 * Torch
