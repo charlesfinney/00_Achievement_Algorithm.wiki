@@ -30,6 +30,7 @@
 * Jitsi
 * Kitra
 * LibreOffice
+* Light Table HTML editor
 * Malware hunter
 * Malwarebytes
 * MAMP
@@ -54,7 +55,9 @@
 * SUPERAntiSpyware
 * Telegram
 * Teracopy
+* TOR
 * Torch
+* Ubuntu 
 * Unified Remote
 * VLC Playee
 * WhatsApp
