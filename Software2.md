@@ -39,7 +39,7 @@ God Mode: Make a new folder on your desktop and name it: `GodMode.{ED7BA470-8E54
 * Malware hunter
 * Malwarebytes
 * MAMP
-* MEGA
+* [MEGA](https://mega.nz/)
 * Mozilla Thunderbird
 * Neo4j Desktop
 * Node.js
