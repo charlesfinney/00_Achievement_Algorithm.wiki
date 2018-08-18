@@ -1,4 +1,7 @@
 ## Windows10
+[O&O ShutUp10](https://www.oo-software.com/en/shutup10)
+or  
+[PowerShell script that enables or disables various tracking components in Windows 10](https://github.com/nathan-alden/windows-10-tracking)
 God Mode: Make a new folder on your desktop and name it: `GodMode.{ED7BA470-8E54-465E-825C-99712043E01C}`
 ### Software
 * 7-zip
