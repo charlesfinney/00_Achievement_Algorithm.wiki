@@ -4,6 +4,8 @@ or
 [PowerShell script that enables or disables various tracking components in Windows 10](https://github.com/nathan-alden/windows-10-tracking)
 God Mode: Make a new folder on your desktop and name it: `GodMode.{ED7BA470-8E54-465E-825C-99712043E01C}`
 ### Software
+* [Chocolatey NuGet is a Machine Package Manager](https://chocolatey.org/install)
+* [ninite](https://ninite.com/.net4.7.2-7zip-avast-discord-eclipse-filezilla-foxit-gimp-glary-greenshot-inkscape-java8-jdkx8-klitecodecs-libreoffice-malwarebytes-notepadplusplus-putty-python-revo-spybot2-super-thunderbird-vlc-vscode-winscp/)
 * 7-zip
 * [AdwCleaner](https://toolslib.net/downloads/viewdownload/1-adwcleaner/)
 * Atom
