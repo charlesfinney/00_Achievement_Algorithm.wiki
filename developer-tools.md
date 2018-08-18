@@ -1,10 +1,15 @@
 ## git
 * [git](https://git-scm.com/download/win)
-* [Git Cheat Sheet](
-* [Git Desktop](https://desktop.github.com/)
+* [Git Cheat Sheet](https://www.git-tower.com/blog/git-cheat-sheet/)
+* [Learn Git Videos](https://www.git-tower.com/learn/git/videos)
+* [GitKraken](https://www.gitkraken.com/download/windows64)
+
 
 ## editors
-* [Download Visual Studio Code](https://code.visualstudio.com/Download)
+### [brackets.io](http://brackets.io/)
+#### Extentions
+
+### [Download Visual Studio Code](https://code.visualstudio.com/Download)
 #### Extentions
 * Bracket Pair Colorizer
 * HTML Boilerplate
