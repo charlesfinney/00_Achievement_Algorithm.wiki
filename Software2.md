@@ -48,7 +48,7 @@ God Mode: Make a new folder on your desktop and name it: `GodMode.{ED7BA470-8E54
 * Mozilla Thunderbird
 * Neo4j Desktop
 * Node.js
-* nomacs
+* [nomacs](https://nomacs.org/)
 * Notepad ++
 * [O&O Shutup 10](https://www.oo-software.com/en/shutup10)
 * Onion Share
