@@ -1,5 +1,5 @@
 #### prerequisites good systems to have
- https://tails.boum.org/
+ [Tails OS](https://tails.boum.org/)- Privacy OS for anyone anywhere  
 Personal Blockchain Services
 ##### steemit
 https://steemit.com/@charlesfinney
